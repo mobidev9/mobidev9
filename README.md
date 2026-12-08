@@ -19,7 +19,7 @@ Exploring modern mobile technologies
 🤝 Connect with me
 GitHub: https://github.com/mobidev9
 
-Email: howmuch.product@gmail.com
+Email: andrei.bely9@gmail.com
 
 Telegram: https://t.me/mobidev9
 
