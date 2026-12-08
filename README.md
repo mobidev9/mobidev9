@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I Mobile Developer | Kotlin | Kotlin Multiplatform (KMP)
 
-<!--
-**mobidev9/mobidev9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Mobile Developer passionate about building modern, scalable, and user-friendly mobile applications.
 
-Here are some ideas to get you started:
+I specialize in Kotlin and Kotlin Multiplatform (KMP), focusing on clean architecture, maintainable code, and high-quality mobile experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Tech Stack
+Languages: Kotlin
+Multiplatform: Kotlin Multiplatform (KMP)
+Mobile Development: Android Development
+Architecture: Clean Architecture, MVVM
+Tools: Git, GitHub, Android Studio
+🚀 What I'm interested in
+Building native Android applications
+Cross-platform development with Kotlin Multiplatform
+Software architecture and clean code
+Exploring modern mobile technologies
+
+🤝 Connect with me
+GitHub: https://github.com/mobidev9
+Email: howmuch.product@gmail.com
+Telegram: https://t.me/mobidev9
+
